@@ -1,0 +1,5 @@
+C:\Users\st322-03\source\repos\Bolnica_VAI\obj\Debug\Bolnica_VAI.csprojAssemblyReference.cache
+C:\Users\st322-03\source\repos\Bolnica_VAI\obj\Debug\MainWindow.g.cs
+C:\Users\st322-03\source\repos\Bolnica_VAI\obj\Debug\App.g.cs
+C:\Users\st322-03\source\repos\Bolnica_VAI\obj\Debug\Bolnica_VAI_MarkupCompile.cache
+C:\Users\st322-03\source\repos\Bolnica_VAI\obj\Debug\Bolnica_VAI_MarkupCompile.lref
